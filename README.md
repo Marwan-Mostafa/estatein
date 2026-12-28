@@ -3,6 +3,8 @@
 A bilingual (English and Arabic) real estate website, built from a Figma design with React, Tailwind CSS
 and JavaScript. It is a frontend portfolio project: the data is mocked and there is no backend.
 
+**Live site: [English](https://estatein-alpha.vercel.app/en) | [العربية](https://estatein-alpha.vercel.app/ar)**
+
 ![The home page in English](docs/images/home-en.webp)
 
 ![Filtered properties in Arabic](docs/images/properties-ar.webp)

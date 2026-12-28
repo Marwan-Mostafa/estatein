@@ -71,17 +71,18 @@ The UFEF Frontend QA Checklist, filled in on 28 December 2026. Results are Passe
 
 ## Browser and release
 
-| Item                              | Result  | Evidence                                                                                                    |
-| --------------------------------- | ------- | ----------------------------------------------------------------------------------------------------------- |
-| Chrome                            | Passed  | Full test suite                                                                                             |
-| Firefox 162                       | Passed  | 38 checks: 7 pages at two widths, and the main journeys, in both languages                                  |
-| WebKit 2.52, the engine of Safari | Passed  | The same 38 checks, on Linux                                                                                |
-| Safari on a Mac or iPhone         | Not Run | No Apple device available                                                                                   |
-| Console errors reviewed           | Passed  | The Chrome tests fail on any console error                                                                  |
-| Build command run                 | Passed  | `npm run build`                                                                                             |
-| Test commands run                 | Passed  | 65 unit and component tests. 98 end-to-end tests: 97 passed in the full run, and the last one after its fix |
-| Known limitations documented      | Passed  | README                                                                                                      |
-| Handoff notes completed           | Passed  | README                                                                                                      |
+| Item                              | Result  | Evidence                                                                                                                  |
+| --------------------------------- | ------- | ------------------------------------------------------------------------------------------------------------------------- |
+| Chrome                            | Passed  | Full test suite                                                                                                           |
+| Firefox 162                       | Passed  | 38 checks: 7 pages at two widths, and the main journeys, in both languages                                                |
+| WebKit 2.52, the engine of Safari | Passed  | The same 38 checks, on Linux                                                                                              |
+| Safari on a Mac or iPhone         | Not Run | No Apple device available                                                                                                 |
+| Console errors reviewed           | Passed  | The Chrome tests fail on any console error                                                                                |
+| Build command run                 | Passed  | `npm run build`                                                                                                           |
+| Test commands run                 | Passed  | 65 unit and component tests. 98 end-to-end tests: 97 passed in the full run, and the last one after its fix               |
+| Live site on Vercel               | Passed  | 8 addresses in both languages opened without errors or broken images. Inner pages load directly, missing files answer 404 |
+| Known limitations documented      | Passed  | README                                                                                                                    |
+| Handoff notes completed           | Passed  | README                                                                                                                    |
 
 ## Lighthouse
 
