@@ -1,0 +1,189 @@
+/*
+ * Estatein design tokens.
+ *
+ * Values at 390, 1440 and 1920 were measured on the Figma page exports.
+ * Values at 768 and 1024 are our recommendation: the design has no tablet screens.
+ */
+
+@theme {
+  /* Only the breakpoints this design uses. */
+  --breakpoint-*: initial;
+  --breakpoint-md: 48rem; /* 768px */
+  --breakpoint-lg: 64rem; /* 1024px */
+  --breakpoint-xl: 90rem; /* 1440px */
+  --breakpoint-2xl: 120rem; /* 1920px */
+
+  /* Only the colors this design uses. */
+  --color-*: initial;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  --color-white: #ffffff;
+
+  --color-canvas: #141414;
+  --color-surface: #191919;
+  --color-surface-raised: #1f1f1f;
+  --color-line: #262626;
+  --color-line-hover: #4d4d4d;
+  --color-content: #ffffff;
+  --color-content-muted: #999999;
+
+  --color-primary: #703bf7;
+  --color-primary-hover: #8254f8;
+  --color-primary-active: #5b26e0;
+  --color-primary-soft: #a685fa;
+  --color-focus: #a685fa;
+  --color-rating: #ffe500;
+
+  /*
+   * Changed from the design for contrast (WCAG 2.2 AA):
+   * in Figma, placeholders are #666666 (3:1) and the border of an empty checkbox is #262626 (1.2:1).
+   */
+  --color-placeholder: #8a8a8a;
+  --color-check-line: #6b6b6b;
+
+  /* Not in the design, which has no error state. */
+  --color-danger: #ff7a7a;
+
+  --font-sans: 'Urbanist Variable', 'IBM Plex Sans Arabic', ui-sans-serif, system-ui, sans-serif;
+
+  /* The light around a primary button under the pointer. */
+  --shadow-glow: 0 0.5rem 1.5rem -0.5rem rgb(112 59 247 / 0.7);
+
+  --animate-progress: progress 8s cubic-bezier(0, 0.9, 0.2, 1) 0.15s both;
+  --animate-turn: turn 24s linear infinite;
+  @keyframes turn {
+    to {
+      transform: rotate(1turn);
+    }
+  }
+  @keyframes progress {
+    from {
+      transform: scaleX(0);
+    }
+    to {
+      transform: scaleX(0.95);
+    }
+  }
+
+  --radius-field: 6px;
+  --radius-control: 8px;
+  --radius-card: 12px;
+}
+
+/* These follow the variables below, so they change with the viewport and language. */
+@theme inline {
+  --text-hero: var(--hero-size);
+  --text-hero--line-height: var(--hero-leading);
+  --text-title: var(--title-size);
+  --text-title--line-height: var(--title-leading);
+  --text-card-title: var(--card-title-size);
+  --text-card-title--line-height: var(--body-leading);
+  --text-price: var(--price-size);
+  --text-price--line-height: var(--body-leading);
+  --text-figure: var(--figure-size);
+  --text-figure--line-height: var(--body-leading);
+  --text-lead: var(--lead-size);
+  --text-lead--line-height: var(--body-leading);
+  --text-body: var(--body-size);
+  --text-body--line-height: var(--body-leading);
+  --text-pill: var(--pill-size);
+  --text-pill--line-height: var(--body-leading);
+  --text-control: var(--control-size);
+  --text-control--line-height: var(--body-leading);
+
+  --spacing-header: var(--header-height);
+  --spacing-gutter: var(--gutter);
+  --spacing-section: var(--section-gap);
+  /* Less space above a section heading, because its stars already stand above the title. */
+  --spacing-section-heading: calc(var(--section-gap) - var(--title-size) * 0.8);
+  --spacing-grid: var(--grid-gap);
+  --spacing-control: var(--control-height);
+  --spacing-field: var(--field-height);
+
+  --container-page: var(--page-width);
+}
+
+:root {
+  --page-width: 99.75rem; /* 1596px */
+  --header-height: 4.1875rem; /* 67px */
+  --gutter: 1rem;
+  --section-gap: 5rem;
+  --grid-gap: 1.25rem;
+
+  --hero-size: 1.75rem;
+  --title-size: 1.75rem;
+  --card-title-size: 1.125rem;
+  --price-size: 1.25rem;
+  --figure-size: 1.5rem;
+  --lead-size: 1rem;
+  --body-size: 0.875rem;
+  --control-size: 0.875rem;
+  --pill-size: 0.875rem;
+
+  --control-height: 3.0625rem; /* 49px */
+  --field-height: 3.375rem; /* 54px */
+
+  --hero-leading: 1.2;
+  --title-leading: 1.5;
+  --body-leading: 1.5;
+
+  @media (width >= 48rem) {
+    --gutter: 2rem;
+    --hero-size: 2.25rem;
+    --title-size: 2rem;
+    --body-size: 1rem;
+  }
+
+  @media (width >= 64rem) {
+    --header-height: 4.75rem; /* 76px */
+    --gutter: 3rem;
+    --section-gap: 6.25rem;
+    --hero-size: 2.5rem;
+    --title-size: 2.125rem;
+    --card-title-size: 1.25rem;
+    --price-size: 1.5rem;
+    --figure-size: 1.875rem;
+    --lead-size: 1.125rem;
+    --field-height: 3.25rem; /* 52px */
+  }
+
+  @media (width >= 90rem) {
+    --gutter: 5rem;
+    --section-gap: 7.5rem;
+    --hero-size: 2.875rem;
+    --title-size: 2.375rem;
+  }
+
+  @media (width >= 120rem) {
+    --header-height: 6.125rem; /* 98px */
+    --section-gap: 9.375rem;
+    --grid-gap: 1.875rem;
+    --hero-size: 3.75rem;
+    --title-size: 3rem;
+    --card-title-size: 1.5rem;
+    --price-size: 1.875rem;
+    --figure-size: 2.5rem;
+    --lead-size: 1.25rem;
+    --body-size: 1.125rem;
+    --control-size: 1.125rem;
+    --pill-size: 1.125rem;
+    --control-height: 3.9375rem; /* 63px */
+    --field-height: 4.25rem; /* 68px */
+  }
+}
+
+/* For visitors who ask their system for more contrast. */
+@media (prefers-contrast: more) {
+  :root {
+    --color-line: #808080;
+    --color-line-hover: #ffffff;
+    --color-content-muted: #cccccc;
+    --color-placeholder: #cccccc;
+  }
+}
+
+/* Arabic letters are taller and need more room between lines. */
+:root:lang(ar) {
+  --hero-leading: 1.45;
+  --body-leading: 1.75;
+}

@@ -1,0 +1,819 @@
+{
+  "common": {
+    "propertyCount_one": "{{count}} property",
+    "propertyCount_other": "{{count}} properties",
+    "comma": ","
+  },
+  "layout": {
+    "skipToContent": "Skip to content",
+    "announcement": {
+      "label": "Announcement",
+      "text": "Discover Your Dream Property with Estatein",
+      "link": "Learn More",
+      "close": "Close announcement"
+    },
+    "homeLink": "Estatein home",
+    "mainNav": "Main",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "menu": "Menu",
+    "switchLanguage": "Switch language",
+    "cta": {
+      "title": "Start Your Real Estate Journey Today",
+      "description": "Your dream property is just a click away. Whether you're looking for a new home, a strategic investment, or expert real estate advice, Estatein is here to assist you every step of the way. Take the first step towards your real estate goals and explore our available properties or get in touch with our team for personalized assistance.",
+      "action": "Explore Properties"
+    },
+    "newsletter": {
+      "label": "Email for our newsletter",
+      "placeholder": "Enter Your Email",
+      "submit": "Subscribe",
+      "invalid": "Enter an email like name@example.com.",
+      "failed": "We could not subscribe you. Please try again.",
+      "success": "You are subscribed. This is a demo, so no email will be sent."
+    },
+    "footerNav": "Footer",
+    "copyright": "© {{year}} Estatein. All Rights Reserved.",
+    "social": "Estatein on {{network}} (opens in a new tab)"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About Us",
+    "properties": "Properties",
+    "services": "Services",
+    "contact": "Contact Us",
+    "terms": "Terms & Conditions"
+  },
+  "footer": {
+    "hero": "Hero Section",
+    "features": "Features",
+    "featured": "Properties",
+    "testimonials": "Testimonials",
+    "faq": "FAQ’s",
+    "story": "Our Story",
+    "works": "Our Works",
+    "process": "How It Works",
+    "team": "Our Team",
+    "clients": "Our Clients",
+    "portfolio": "Portfolio",
+    "categories": "Categories",
+    "valuation": "Valuation Mastery",
+    "marketing": "Strategic Marketing",
+    "negotiation": "Negotiation Wizardry",
+    "closing": "Closing Success",
+    "management": "Property Management",
+    "form": "Contact Form",
+    "offices": "Our Offices"
+  },
+  "pages": {
+    "home": {
+      "metaTitle": "Estatein | Discover Your Dream Property",
+      "title": "Discover Your Dream Property with Estatein",
+      "description": "Your journey to finding the perfect property begins here. Explore our listings to find the home that matches your dreams.",
+      "sections": {
+        "features": "What We Offer",
+        "featured-properties": "Featured Properties",
+        "testimonials": "What Our Clients Say",
+        "faq": "Frequently Asked Questions"
+      },
+      "hero": {
+        "learnMore": "Learn More",
+        "browse": "Browse Properties",
+        "badge": "Discover Your Dream Property"
+      },
+      "featured": {
+        "description": "Explore our handpicked selection of featured properties. Each listing offers a glimpse into exceptional homes and investments available through Estatein. Click \"View Property Details\" for more information.",
+        "viewAll": "View All Properties"
+      }
+    },
+    "about": {
+      "metaTitle": "About Us | Estatein",
+      "title": "Our Journey",
+      "description": "Our story is one of continuous growth and evolution. We started as a small team with big dreams, determined to create a real estate platform that transcended the ordinary. Over the years, we've expanded our reach, forged valuable partnerships, and gained the trust of countless clients.",
+      "sections": {
+        "values": "Our Values",
+        "achievements": "Our Achievements",
+        "process": "Navigating the Estatein Experience",
+        "team": "Meet the Estatein Team",
+        "clients": "Our Valued Clients"
+      },
+      "photo": "A hand holding a model of a modern two-story house",
+      "values": {
+        "description": "Our story is one of continuous growth and evolution. We started as a small team with big dreams, determined to create a real estate platform that transcended the ordinary.",
+        "items": {
+          "trust": {
+            "title": "Trust",
+            "text": "Trust is the cornerstone of every successful real estate transaction."
+          },
+          "excellence": {
+            "title": "Excellence",
+            "text": "We set the bar high for ourselves. From the properties we list to the services we provide."
+          },
+          "client": {
+            "title": "Client-Centric",
+            "text": "Your dreams and needs are at the center of our universe. We listen, understand."
+          },
+          "commitment": {
+            "title": "Our Commitment",
+            "text": "We are dedicated to providing you with the highest level of service, professionalism, and support."
+          }
+        }
+      },
+      "achievements": {
+        "description": "Our story is one of continuous growth and evolution. We started as a small team with big dreams, determined to create a real estate platform that transcended the ordinary.",
+        "items": {
+          "years": {
+            "title": "16+ Years of Excellence",
+            "text": "With over 16 years in the industry, we've amassed a wealth of knowledge and experience."
+          },
+          "clients": {
+            "title": "Happy Clients",
+            "text": "Our greatest achievement is the satisfaction of our clients. Their success stories fuel our passion for what we do."
+          },
+          "recognition": {
+            "title": "Industry Recognition",
+            "text": "We've earned the respect of our peers and industry leaders, with accolades and awards that reflect our commitment to excellence."
+          }
+        }
+      },
+      "process": {
+        "description": "At Estatein, we've designed a straightforward process to help you find and purchase your dream property with ease. Here's a step-by-step guide to how it all works.",
+        "step": "Step {{number}}",
+        "items": [
+          {
+            "title": "Discover a World of Possibilities",
+            "text": "Your journey begins with exploring our carefully curated property listings. Use our intuitive search tools to filter properties based on your preferences, including location, price and size."
+          },
+          {
+            "title": "Narrowing Down Your Choices",
+            "text": "Once you've found properties that catch your eye, make a shortlist. This allows you to compare and revisit your favorites as you make your decision."
+          },
+          {
+            "title": "Personalized Guidance",
+            "text": "Have questions about a property or need more information? Our dedicated team of real estate experts is just a call or message away."
+          },
+          {
+            "title": "See It for Yourself",
+            "text": "Arrange viewings of the properties you're interested in. We'll coordinate with the property owners and accompany you to ensure you get a firsthand look at your potential new home."
+          },
+          {
+            "title": "Making Informed Decisions",
+            "text": "Before making an offer, our team will assist you with due diligence, including property inspections, legal checks, and market analysis. We want you to be fully informed."
+          },
+          {
+            "title": "Getting the Best Deal",
+            "text": "We'll help you negotiate the best terms and prepare your offer. Our goal is to secure the property at the right price and on favorable terms."
+          }
+        ]
+      },
+      "team": {
+        "description": "At Estatein, our success is driven by the dedication and expertise of our team. Get to know the people behind our mission to make your real estate dreams a reality.",
+        "sayHello": "Say Hello",
+        "sayHelloTo": "Say Hello to {{name}}",
+        "twitter": "{{name}} on Twitter (opens in a new tab)",
+        "items": [
+          {
+            "id": "max-mitchell",
+            "name": "Max Mitchell",
+            "role": "Founder"
+          },
+          {
+            "id": "sarah-johnson",
+            "name": "Sarah Johnson",
+            "role": "Chief Real Estate Officer"
+          },
+          {
+            "id": "david-brown",
+            "name": "David Brown",
+            "role": "Head of Property Management"
+          },
+          {
+            "id": "michael-turner",
+            "name": "Michael Turner",
+            "role": "Legal Counsel"
+          }
+        ]
+      },
+      "clients": {
+        "description": "At Estatein, we have had the privilege of working with a diverse range of clients across various industries. Here are some of the clients we've had the pleasure of serving.",
+        "since": "Since {{year}}",
+        "visit": "Visit Website",
+        "visitName": "Visit Website: {{name}} (opens in a new tab)",
+        "domain": "Domain",
+        "category": "Category",
+        "said": "What They Said",
+        "items": [
+          {
+            "id": "abc",
+            "year": "2019",
+            "name": "ABC Corporation",
+            "domain": "Commercial Real Estate",
+            "category": "Luxury Home Development",
+            "quote": "Estatein's expertise in finding the perfect office space for our expanding operations was invaluable. They truly understand our business needs."
+          },
+          {
+            "id": "greentech",
+            "year": "2018",
+            "name": "GreenTech Enterprises",
+            "domain": "Commercial Real Estate",
+            "category": "Retail Space",
+            "quote": "Estatein's ability to identify prime retail locations helped us expand our brand presence. They are a trusted partner in our growth."
+          },
+          {
+            "id": "harbor",
+            "year": "2020",
+            "name": "Harbor Hospitality Group",
+            "domain": "Hospitality",
+            "category": "Boutique Hotels",
+            "quote": "They found us two waterfront buildings that were not on the market yet, and stayed with us until opening day."
+          },
+          {
+            "id": "northside",
+            "year": "2021",
+            "name": "Northside Clinics",
+            "domain": "Healthcare",
+            "category": "Medical Offices",
+            "quote": "Every location had to meet strict rules. Estatein checked them all before we visited, which saved us months of work."
+          }
+        ]
+      }
+    },
+    "properties": {
+      "metaTitle": "Properties | Estatein",
+      "title": "Find Your Dream Property",
+      "description": "Welcome to Estatein, where your dream property awaits in every corner of our beautiful world. Explore our curated selection of properties, each offering a unique story and a chance to redefine your life. With categories to suit every dreamer, your journey starts here.",
+      "sections": {
+        "search": "Search and Filters",
+        "listings": "Discover a World of Possibilities",
+        "request": "Let's Make it Happen"
+      },
+      "listingsDescription": "Our portfolio of properties is as diverse as your dreams. Explore the following categories to find the perfect property that resonates with your vision of home."
+    },
+    "services": {
+      "metaTitle": "Services | Estatein",
+      "title": "Elevate Your Real Estate Experience",
+      "description": "Welcome to Estatein, where your real estate aspirations meet expert guidance. Explore our comprehensive range of services, each designed to cater to your unique needs and dreams.",
+      "sections": {
+        "property-value": "Unlock Property Value",
+        "property-management": "Effortless Property Management",
+        "investments": "Smart Investments, Informed Decisions"
+      },
+      "cards": {
+        "valuation": {
+          "title": "Valuation Mastery",
+          "text": "Discover the true worth of your property with our expert valuation services."
+        },
+        "marketing": {
+          "title": "Strategic Marketing",
+          "text": "Selling a property requires more than just a listing; it demands a strategic marketing approach."
+        },
+        "negotiation": {
+          "title": "Negotiation Wizardry",
+          "text": "Negotiating the best deal is an art, and our negotiation experts are masters of it."
+        },
+        "closing": {
+          "title": "Closing Success",
+          "text": "A successful sale is not complete until the closing. We guide you through the intricate closing process."
+        },
+        "tenants": {
+          "title": "Tenant Harmony",
+          "text": "Our Tenant Management services ensure that your tenants have a smooth experience, reducing vacancies."
+        },
+        "maintenance": {
+          "title": "Maintenance Ease",
+          "text": "Say goodbye to property maintenance headaches. We handle all aspects of property upkeep."
+        },
+        "finance": {
+          "title": "Financial Peace of Mind",
+          "text": "Managing property finances can be complex. Our financial experts take care of rent collection."
+        },
+        "legal": {
+          "title": "Legal Guardian",
+          "text": "Stay compliant with property laws and regulations effortlessly."
+        },
+        "insight": {
+          "title": "Market Insight",
+          "text": "Stay ahead of market trends with our expert Market Analysis. We provide in-depth insights into real estate market conditions."
+        },
+        "returns": {
+          "title": "ROI Assessment",
+          "text": "Make investment decisions with confidence. Our ROI Assessment services evaluate the potential returns on your investments."
+        },
+        "strategies": {
+          "title": "Customized Strategies",
+          "text": "Every investor is unique, and so are their goals. We develop Customized Investment Strategies tailored to your specific needs."
+        },
+        "diversification": {
+          "title": "Diversification Mastery",
+          "text": "Diversify your real estate portfolio effectively. Our experts guide you in spreading your investments across various property types and locations."
+        }
+      },
+      "descriptions": {
+        "property-value": "Selling your property should be a rewarding experience, and at Estatein, we make sure it is. Our Property Selling Service is designed to maximize the value of your property, ensuring you get the best deal possible. Explore the categories below to see how we can help you at every step of your selling journey.",
+        "property-management": "Owning a property should be a pleasure, not a hassle. Estatein's Property Management Service takes the stress out of property ownership, offering comprehensive solutions tailored to your needs. Explore the categories below to see how we can make property management effortless for you.",
+        "investments": "Building a real estate portfolio requires a strategic approach. Estatein's Investment Advisory Service empowers you to make smart investments and informed decisions."
+      },
+      "cta": {
+        "action": "Learn More",
+        "property-value": {
+          "title": "Unlock the Value of Your Property Today",
+          "text": "Ready to unlock the true value of your property? Explore our Property Selling Service categories and let us help you achieve the best deal possible for your valuable asset."
+        },
+        "property-management": {
+          "title": "Experience Effortless Property Management",
+          "text": "Ready to experience hassle-free property management? Explore our Property Management Service categories and let us handle the complexities while you enjoy the benefits of property ownership."
+        },
+        "investments": {
+          "title": "Unlock Your Investment Potential",
+          "text": "Explore our Investment Advisory Service categories and let us handle the complexities while you enjoy the benefits of property ownership."
+        }
+      }
+    },
+    "contact": {
+      "metaTitle": "Contact Us | Estatein",
+      "title": "Get in Touch with Estatein",
+      "description": "Welcome to Estatein's Contact Us page. We're here to assist you with any inquiries, requests, or feedback you may have. Whether you're looking to buy or sell a property, explore investment opportunities, or simply want to connect, we're just a message away. Reach out to us, and let's start a conversation.",
+      "sections": {
+        "contact-form": "Let's Connect",
+        "offices": "Discover Our Office Locations",
+        "gallery": "Explore Estatein's World"
+      },
+      "methods": {
+        "label": "Ways to reach us",
+        "email": "Email us",
+        "phone": "Call us",
+        "headquarters": "Main Headquarters",
+        "social": "Follow us",
+        "newTab": "{{network}} (opens in a new tab)"
+      },
+      "formDescription": "We're excited to connect with you and learn more about your real estate goals. Use the form below to get in touch with Estatein. Whether you're a prospective client, partner, or simply curious about our services, we're here to answer your questions and provide the assistance you need.",
+      "officeList": {
+        "description": "Estatein is here to serve you across multiple locations. Whether you're looking to meet our team, discuss real estate opportunities, or simply drop by for a chat, we have offices conveniently located to serve your needs. Explore the categories below to find the Estatein office nearest to you.",
+        "filter": "Show offices",
+        "all": "All",
+        "regional": "Regional",
+        "international": "International",
+        "count_one": "{{count}} office",
+        "count_other": "{{count}} offices",
+        "directions": "Get Direction",
+        "directionsTo": "Get Direction: {{address}} (opens in a new tab)",
+        "items": {
+          "headquarters": {
+            "kind": "Main Headquarters",
+            "address": "123 Estatein Plaza, City Center, Metropolis",
+            "text": "Our main headquarters serve as the heart of Estatein. Located in the bustling city center, this is where our core team of experts operates, driving the excellence and innovation that define us.",
+            "city": "Metropolis"
+          },
+          "regional": {
+            "kind": "Regional Office",
+            "address": "456 Urban Avenue, Downtown District, Metropolis",
+            "text": "Estatein's presence extends to multiple regions, each with its own dynamic real estate landscape. Discover our regional offices, staffed by local experts who understand the nuances of their respective markets.",
+            "city": "Metropolis"
+          },
+          "cairo": {
+            "kind": "International Office",
+            "address": "78 Garden Street, New Cairo, Cairo",
+            "text": "Our Cairo team helps families and investors across Egypt, in Arabic and English, from the first viewing to the final signature.",
+            "city": "Cairo"
+          },
+          "dubai": {
+            "kind": "International Office",
+            "address": "12 Marina Boulevard, Dubai Marina, Dubai",
+            "text": "Our Dubai office connects buyers from abroad with homes and investments in the Gulf, and guides them through the local rules.",
+            "city": "Dubai"
+          }
+        }
+      },
+      "photos": {
+        "description": "Step inside the world of Estatein, where professionalism meets warmth, and expertise meets passion. Our gallery offers a glimpse into our team and workspaces, inviting you to get to know us better.",
+        "alt": {
+          "workspace": "Desks and computers in our bright office",
+          "colleagues": "Four smiling colleagues in dark suits",
+          "planning": "The team planning around a wooden table",
+          "manager": "A manager standing in front of the team",
+          "agent": "An agent smiling with colleagues behind",
+          "handshake": "An agent and a client shaking hands"
+        }
+      }
+    },
+    "terms": {
+      "metaTitle": "Terms & Conditions | Estatein",
+      "title": "Terms & Conditions",
+      "description": "Estatein is a demo project. It does not sell or rent real properties.",
+      "sections": {
+        "use": "Using this site",
+        "content": "Content and credits",
+        "privacy": "Privacy Policy"
+      },
+      "text": {
+        "use": [
+          "This website is a portfolio project that shows frontend work. Estatein is not a real company, and this page is not a legal agreement.",
+          "The properties, prices, people, offices, reviews and phone numbers are made up. Do not make a decision based on them.",
+          "The cost estimates on the property pages use example rates. They are not financial advice."
+        ],
+        "content": [
+          "The design, the photos and most of the English text come from a free template by Produce UI, used under the CC BY 4.0 license.",
+          "Links to social networks, maps and client websites open general pages of other sites, which have their own rules."
+        ],
+        "privacy": [
+          "The forms check what you write, but they do not send or store it. When you leave the page, it is gone.",
+          "The site does not use cookies, analytics or ads. Your browser remembers one thing until you close the tab: whether you closed the announcement at the top."
+        ]
+      }
+    }
+  },
+  "errors": {
+    "backHome": "Back to home",
+    "notFound": {
+      "title": "Page not found",
+      "description": "This page does not exist or has moved."
+    },
+    "unexpected": {
+      "title": "Something went wrong",
+      "description": "The page could not be shown. Go back to home and try again."
+    }
+  },
+  "styleGuide": {
+    "metaTitle": "Style guide | Estatein",
+    "title": "Estatein style guide",
+    "description": "Every shared building block of the site with its states. Use it to review the foundation before the pages are built.",
+    "sections": {
+      "colors": "Colors",
+      "typography": "Typography",
+      "buttons": "Buttons",
+      "icons": "Icons",
+      "form": "Form fields",
+      "language": "Numbers and plurals"
+    },
+    "colors": {
+      "canvas": "Page background",
+      "surface": "Card surface",
+      "line": "Border",
+      "check-line": "Checkbox border",
+      "content-muted": "Secondary text",
+      "primary": "Primary",
+      "primary-soft": "Primary soft",
+      "danger": "Error"
+    },
+    "typography": {
+      "hero": "Discover Your Dream Property with Estatein",
+      "title": "Featured Properties",
+      "cardTitle": "Seaside Serenity Villa",
+      "body": "Your journey to finding the perfect property begins here. Explore our listings to find the home that matches your dreams."
+    },
+    "buttons": {
+      "primary": "Browse Properties",
+      "secondary": "Learn More",
+      "surface": "View All Properties",
+      "loading": "Sending",
+      "disabled": "Unavailable",
+      "toggleLoading": "Try the loading state"
+    },
+    "form": {
+      "description": "Send the form empty to see the errors. Nothing is sent anywhere.",
+      "name": "First Name",
+      "namePlaceholder": "Enter First Name",
+      "email": "Email",
+      "emailPlaceholder": "Enter your Email",
+      "emailHint": "We only use it to answer you.",
+      "type": "Property Type",
+      "typePlaceholder": "Select Property Type",
+      "villa": "Villa",
+      "apartment": "Apartment",
+      "townhouse": "Townhouse",
+      "contact": "Preferred Contact Method",
+      "phone": "Phone",
+      "message": "Message",
+      "messagePlaceholder": "Enter your Message here..",
+      "terms": "I agree with Terms of Use and Privacy Policy",
+      "submit": "Send Your Message",
+      "success": "All fields are valid. This is a demo, so nothing was sent.",
+      "errors": {
+        "name": "Enter your first name.",
+        "email": "Enter an email like name@example.com.",
+        "type": "Choose a property type.",
+        "contact": "Choose how we should contact you.",
+        "message": "Write a short message.",
+        "terms": "Accept the terms to continue."
+      }
+    }
+  },
+  "property": {
+    "location": {
+      "malibu": "Malibu, California",
+      "new-york": "New York, New York",
+      "miami": "Miami, Florida",
+      "chicago": "Chicago, Illinois",
+      "austin": "Austin, Texas",
+      "seattle": "Seattle, Washington",
+      "aspen": "Aspen, Colorado"
+    },
+    "type": {
+      "villa": "Villa",
+      "apartment": "Apartment",
+      "townhouse": "Townhouse",
+      "cottage": "Cottage"
+    },
+    "category": {
+      "coastal": "Coastal Escapes - Where Waves Beckon",
+      "urban": "Urban Oasis - Life in the Heart of the City",
+      "countryside": "Countryside Charm - Escape to Nature's Embrace"
+    },
+    "price": "Price",
+    "readMore": "Read More",
+    "view": "View Property Details",
+    "bedrooms": "Bedrooms",
+    "bathrooms": "Bathrooms",
+    "area": "Area",
+    "areaValue": "{{value}} Square Feet",
+    "bedroomCount_one": "{{count}}-Bedroom",
+    "bedroomCount_other": "{{count}}-Bedroom",
+    "bathroomCount_one": "{{count}}-Bathroom",
+    "bathroomCount_other": "{{count}}-Bathroom"
+  },
+  "filters": {
+    "searchLabel": "Search by name or location",
+    "searchPlaceholder": "Search For A Property",
+    "submit": "Find Property",
+    "clear": "Clear all filters",
+    "names": {
+      "location": "Location",
+      "type": "Property Type",
+      "price": "Pricing Range",
+      "size": "Property Size",
+      "year": "Build Year"
+    },
+    "price": {
+      "under-500k": "Under $500K",
+      "500k-1m": "$500K to $1M",
+      "1m-2m": "$1M to $2M",
+      "over-2m": "$2M and above"
+    },
+    "size": {
+      "under-1500": "Under 1,500 sq ft",
+      "1500-2500": "1,500 to 2,500 sq ft",
+      "2500-4000": "2,500 to 4,000 sq ft",
+      "over-4000": "4,000 sq ft and above"
+    },
+    "year": {
+      "before-2000": "Before 2000",
+      "2000-2009": "2000 to 2009",
+      "2010-2019": "2010 to 2019",
+      "since-2020": "2020 and later"
+    }
+  },
+  "results": {
+    "loading": "Loading properties",
+    "emptyTitle": "No properties match your search",
+    "emptyDescription": "Try fewer filters or a different word.",
+    "errorTitle": "We could not load the properties",
+    "errorDescription": "Check your connection and try again.",
+    "retry": "Try again",
+    "pagination": "Pages of results",
+    "page": "<current>{{page}}</current> of {{pageCount}}",
+    "previous": "Previous page",
+    "next": "Next page"
+  },
+  "gallery": {
+    "label": "Photos of {{name}}",
+    "photo": "{{name}}, photo {{number}} of {{count}}",
+    "previous": "Previous photo",
+    "next": "Next photo"
+  },
+  "details": {
+    "description": "Description",
+    "features": "Key Features and Amenities",
+    "inquire": "Inquire About {{name}}",
+    "inquireDescription": "Interested in this property? Fill out the form below, and our real estate experts will get back to you with more details, including scheduling a viewing and answering any questions you may have.",
+    "pricing": "Comprehensive Pricing Details",
+    "pricingDescription": "At Estatein, transparency is key. We want you to have a clear understanding of all costs associated with your property investment. Below, we break down the pricing for {{name}} to help you make an informed decision.",
+    "note": "Note",
+    "noteText": "The figures provided below are estimates and may vary depending on the property, location, and individual circumstances.",
+    "listingPrice": "Listing Price",
+    "learnMore": "Learn More",
+    "learnMoreAbout": "Learn More: {{topic}}"
+  },
+  "costs": {
+    "groups": {
+      "fees": "Additional Fees",
+      "monthly": "Monthly Costs",
+      "initial": "Total Initial Costs",
+      "expenses": "Monthly Expenses"
+    },
+    "labels": {
+      "transferTax": "Property Transfer Tax",
+      "legalFees": "Legal Fees",
+      "inspection": "Home Inspection",
+      "yearlyInsurance": "Property Insurance",
+      "mortgageFees": "Mortgage Fees",
+      "monthlyTax": "Property Taxes",
+      "monthlyFee": "Homeowners' Association Fee",
+      "price": "Listing Price",
+      "additionalFees": "Additional Fees",
+      "downPayment": "Down Payment",
+      "mortgage": "Mortgage Amount",
+      "mortgagePayment": "Mortgage Payment",
+      "monthlyInsurance": "Property Insurance"
+    },
+    "notes": {
+      "transferTax": "Based on the sale price and local regulations",
+      "legalFees": "Approximate cost for legal services, including title transfer",
+      "inspection": "Recommended for due diligence",
+      "yearlyInsurance": "Annual cost for comprehensive property insurance",
+      "mortgageFees": "If applicable, consult with your lender for specific details",
+      "monthlyTax": "Approximate monthly property tax based on the sale price and local rates",
+      "monthlyFee": "Monthly fee for common area maintenance and security",
+      "additionalFees": "Property transfer tax, legal fees, inspection, insurance",
+      "downPayment": "20%",
+      "mortgage": "If applicable",
+      "mortgagePayment": "If applicable",
+      "monthlyInsurance": "Approximate monthly cost"
+    },
+    "varies": "Varies",
+    "variesByTerms": "Varies based on terms and interest rate"
+  },
+  "forms": {
+    "labels": {
+      "firstName": "First Name",
+      "lastName": "Last Name",
+      "email": "Email",
+      "phone": "Phone",
+      "location": "Preferred Location",
+      "type": "Property Type",
+      "bathrooms": "No. of Bathrooms",
+      "bedrooms": "No. of Bedrooms",
+      "budget": "Budget",
+      "contactMethod": "Preferred Contact Method",
+      "property": "Selected Property",
+      "message": "Message",
+      "inquiryType": "Inquiry Type",
+      "source": "How Did You Hear About Us?"
+    },
+    "placeholders": {
+      "firstName": "Enter First Name",
+      "lastName": "Enter Last Name",
+      "email": "Enter your Email",
+      "phone": "Enter Phone Number",
+      "location": "Select Location",
+      "type": "Select Property Type",
+      "bathrooms": "Select no. of Bathrooms",
+      "bedrooms": "Select no. of Bedrooms",
+      "budget": "Select Budget",
+      "message": "Enter your Message here..",
+      "inquiryType": "Select Inquiry Type",
+      "source": "Select"
+    },
+    "errors": {
+      "firstName": "Enter your first name.",
+      "lastName": "Enter your last name.",
+      "email": "Enter an email like name@example.com.",
+      "phone": "Enter a phone number like +1 555 010 0199.",
+      "contactMethod": "Choose how we should contact you.",
+      "message": "Write a short message.",
+      "terms": "Accept the terms to continue."
+    },
+    "atLeast": "{{count}} or more",
+    "byPhone": "Phone",
+    "byEmail": "Email",
+    "terms": "I agree with <terms>Terms of Use</terms> and <privacy>Privacy Policy</privacy>",
+    "newTab": "(opens in a new tab)",
+    "submit": "Send Your Message",
+    "failed": "We could not send your message. Nothing you wrote is lost. Please try again.",
+    "sentTitle": "Thank you, {{name}}",
+    "sentDescription": "Your message passed every check. This is a demo, so nothing was sent and no one will contact you.",
+    "again": "Send another message",
+    "requestDescription": "Ready to take the first step toward your dream property? Fill out the form below, and our real estate wizards will work their magic to find your perfect match. Don't wait; let's embark on this exciting journey together.",
+    "inquiryTypes": {
+      "buying": "Buying a property",
+      "selling": "Selling a property",
+      "management": "Property management",
+      "investment": "Investment advice",
+      "other": "Something else"
+    },
+    "sources": {
+      "search": "Search engine",
+      "social": "Social media",
+      "friend": "A friend or colleague",
+      "ad": "An advertisement",
+      "other": "Other"
+    }
+  },
+  "stats": {
+    "customers": {
+      "value": "200+",
+      "label": "Happy Customers"
+    },
+    "properties": {
+      "value": "10k+",
+      "label": "Properties For Clients"
+    },
+    "years": {
+      "value": "16+",
+      "label": "Years of Experience"
+    }
+  },
+  "carousel": {
+    "previous": "Previous: {{label}}",
+    "next": "Next: {{label}}",
+    "showLess": "Show Less"
+  },
+  "testimonials": {
+    "description": "Read the success stories and heartfelt testimonials from our valued clients. Discover why they chose Estatein for their real estate needs.",
+    "viewAll": "View All Testimonials",
+    "rating": "Rated 5 out of 5",
+    "items": [
+      {
+        "id": "wade-warren",
+        "title": "Exceptional Service!",
+        "text": "Our experience with Estatein was outstanding. Their team's dedication and professionalism made finding our dream home a breeze. Highly recommended!",
+        "name": "Wade Warren",
+        "place": "USA, California"
+      },
+      {
+        "id": "emelie-thomson",
+        "title": "Efficient and Reliable",
+        "text": "Estatein provided us with top-notch service. They helped us sell our property quickly and at a great price. We couldn't be happier with the results.",
+        "name": "Emelie Thomson",
+        "place": "USA, Florida"
+      },
+      {
+        "id": "john-mans",
+        "title": "Trusted Advisors",
+        "text": "The Estatein team guided us through the entire buying process. Their knowledge and commitment to our needs were impressive. Thank you for your support!",
+        "name": "John Mans",
+        "place": "USA, Nevada"
+      },
+      {
+        "id": "lina-haddad",
+        "title": "Clear From Day One",
+        "text": "Every cost was explained before we signed anything. We knew exactly what we were paying for and why, which made the decision easy.",
+        "name": "Lina Haddad",
+        "place": "USA, Illinois"
+      },
+      {
+        "id": "omar-saleh",
+        "title": "A Smooth Move",
+        "text": "We bought our apartment from another city. The team arranged the viewings, answered every question and kept us informed until we had the keys.",
+        "name": "Omar Saleh",
+        "place": "USA, New York"
+      },
+      {
+        "id": "grace-miller",
+        "title": "They Truly Listen",
+        "text": "We asked for a garden and a quiet street, and that is what they showed us. No pressure and no wasted visits. A wonderful experience.",
+        "name": "Grace Miller",
+        "place": "USA, Texas"
+      }
+    ]
+  },
+  "faq": {
+    "title": "Frequently Asked Questions",
+    "description": "Find answers to common questions about Estatein's services, property listings, and the real estate process. We're here to provide clarity and assist you every step of the way.",
+    "viewAll": "View All FAQ’s",
+    "readMore": "Read More",
+    "readLess": "Read Less",
+    "items": [
+      {
+        "id": "search",
+        "question": "How do I search for properties on Estatein?",
+        "summary": "Learn how to use our user-friendly search tools to find properties that match your criteria.",
+        "answer": "Open the Properties page and type a name or a city in the search bar. You can then narrow the results by location, property type, price, size and build year. The address of the page keeps your choices, so you can save it or share it."
+      },
+      {
+        "id": "documents",
+        "question": "What documents do I need to sell my property through Estatein?",
+        "summary": "Find out about the necessary documentation for listing your property with us.",
+        "answer": "You usually need the title deed, a valid ID, recent property tax receipts and any mortgage details. The exact list depends on where the property is, so our team confirms it with you before listing."
+      },
+      {
+        "id": "contact",
+        "question": "How can I contact an Estatein agent?",
+        "summary": "Discover the different ways you can get in touch with our experienced agents.",
+        "answer": "Send the form on the Contact page, or use the inquiry form on any property page to ask about that property. You can also call or email the office nearest to you."
+      },
+      {
+        "id": "viewing",
+        "question": "How do I arrange a property viewing?",
+        "summary": "See how to book a visit and what to expect on the day.",
+        "answer": "Open the property and send its inquiry form with the days that suit you. An agent agrees on a time with the owner and meets you there. Most viewings take about 30 minutes."
+      },
+      {
+        "id": "costs",
+        "question": "What costs should I expect besides the price?",
+        "summary": "Get an overview of the taxes, fees and monthly costs of owning a home.",
+        "answer": "Plan for the transfer tax, legal fees, a home inspection and insurance, plus monthly costs such as property tax and association fees. Every property page lists an estimate of each one."
+      },
+      {
+        "id": "management",
+        "question": "Can Estatein manage my property for me?",
+        "summary": "Read what our property management service covers.",
+        "answer": "Yes. We find and screen tenants, collect the rent, arrange maintenance and keep the paperwork in order. You receive a clear report, and you decide how involved you want to be."
+      }
+    ]
+  },
+  "quickLinks": {
+    "home": "Find Your Dream Home",
+    "value": "Unlock Property Value",
+    "management": "Effortless Property Management",
+    "investments": "Smart Investments, Informed Decisions"
+  }
+}
