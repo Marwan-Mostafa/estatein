@@ -176,3 +176,49 @@ test('every page names its address in each language', async ({ page, baseURL }) 
   await page.goto('/en/properties?type=villa');
   await expectAddresses('/properties');
 });
+
+test('a link to a section moves the focus each time it is pressed', async ({ page }) => {
+  await page.goto('/en');
+  const link = page.getByRole('contentinfo').locator('a[href="/en#faq"]');
+  for (let press = 0; press < 2; press += 1) {
+    await link.press('Enter');
+    await expect(page.locator('#faq')).toBeFocused();
+  }
+});
+
+test('a hash that cannot be decoded does not break the page', async ({ page }) => {
+  await page.goto('/en');
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(en.pages.home.title);
+  await page.evaluate(() => {
+    window.location.hash = '%';
+  });
+  await expect(page.getByRole('main')).toBeFocused();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(en.pages.home.title);
+});
+
+test('gallery keys leave the shortcuts of the browser alone', async ({ page }) => {
+  await page.goto(DETAILS);
+  const gallery = page.getByRole('region', { name: 'Photos of Seaside Serenity Villa' });
+  const photo = (number) =>
+    gallery.getByRole('button', { name: `Seaside Serenity Villa, photo ${number} of 9` });
+  await photo(1).press('Shift+ArrowRight');
+  await expect(photo(1)).toHaveAttribute('aria-current', 'true');
+  await photo(1).press('ArrowRight');
+  await expect(photo(2)).toHaveAttribute('aria-current', 'true');
+});
+
+test('the gallery does not animate when motion is reduced', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto(DETAILS);
+  const strip = page
+    .getByRole('region', { name: 'Photos of Seaside Serenity Villa' })
+    .locator('ul');
+  const moved = await strip.evaluate(async (list) => {
+    list.lastElementChild.querySelector('button').click();
+    await new Promise(requestAnimationFrame);
+    await new Promise(requestAnimationFrame);
+    return list.scrollLeft >= list.scrollWidth - list.clientWidth - 1;
+  });
+  expect(moved).toBe(true);
+});

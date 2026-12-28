@@ -2,10 +2,7 @@ import { useState } from 'react';
 import { useTranslation } from 'react-i18next';
 import Button from '../ui/Button.jsx';
 import Carousel from '../ui/Carousel.jsx';
-import SectionHeading from '../ui/SectionHeading.jsx';
-
-/** The space between a section's heading and its content. */
-export const HEADING_SPACE = 'mb-10 lg:mb-15 2xl:mb-20';
+import SectionHeading, { HEADING_SPACE } from '../ui/SectionHeading.jsx';
 
 /**
  * A section heading above a carousel, with a button that shows every card at once.

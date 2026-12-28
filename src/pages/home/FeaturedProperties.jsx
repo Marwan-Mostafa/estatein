@@ -1,10 +1,9 @@
 import { Suspense } from 'react';
 import { useTranslation } from 'react-i18next';
 import { Await, useRevalidator } from 'react-router';
-import { HEADING_SPACE } from '../../components/sections/CarouselSection.jsx';
 import Button from '../../components/ui/Button.jsx';
 import Carousel from '../../components/ui/Carousel.jsx';
-import SectionHeading from '../../components/ui/SectionHeading.jsx';
+import SectionHeading, { HEADING_SPACE } from '../../components/ui/SectionHeading.jsx';
 import Message from '../../features/properties/Message.jsx';
 import PropertyCard, { PropertyCardSkeleton } from '../../features/properties/PropertyCard.jsx';
 import { useLocalizedPath } from '../../hooks/useLocalizedPath.js';

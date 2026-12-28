@@ -3,7 +3,7 @@ import { useTranslation } from 'react-i18next';
 import { useLoaderData, useRevalidator, useSearchParams } from 'react-router';
 import Container from '../../components/ui/Container.jsx';
 import PageHero from '../../components/ui/PageHero.jsx';
-import SectionHeading from '../../components/ui/SectionHeading.jsx';
+import SectionHeading, { HEADING_SPACE } from '../../components/ui/SectionHeading.jsx';
 import RequestForm from '../../features/inquiry/RequestForm.jsx';
 import {
   FILTER_NAMES,
@@ -73,7 +73,7 @@ export default function PropertiesPage() {
             id="listings-title"
             title={t('pages.properties.sections.listings')}
             description={t('pages.properties.listingsDescription')}
-            className="mb-10 lg:mb-15 2xl:mb-20"
+            className={HEADING_SPACE}
           />
           <PropertyResults
             key={requestId}
@@ -90,7 +90,7 @@ export default function PropertiesPage() {
             id="request-title"
             title={t('pages.properties.sections.request')}
             description={t('forms.requestDescription')}
-            className="mb-10 lg:mb-15 2xl:mb-20"
+            className={HEADING_SPACE}
           />
           <RequestForm labelledBy="request-title" />
         </section>

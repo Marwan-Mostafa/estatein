@@ -37,17 +37,17 @@ The UFEF Frontend QA Checklist, filled in on 28 December 2026. Results are Passe
 
 ## Accessibility
 
-| Item                                  | Result  | Evidence                                                             |
-| ------------------------------------- | ------- | -------------------------------------------------------------------- |
-| Semantic landmarks and headings       | Passed  | axe on every page, in both languages                                 |
-| Keyboard-only navigation              | Passed  | Walk through every focus stop on 9 combinations of page and language |
-| Visible focus                         | Passed  | Same walk                                                            |
-| Labels and accessible names           | Passed  | axe                                                                  |
-| Contrast                              | Passed  | axe, and 4.59:1 or more where axe cannot decide                      |
-| Error identification and instructions | Passed  | `FormField.test.jsx`, `InquiryForm.test.jsx`                         |
-| Dialog and menu focus behavior        | Passed  | `layout.spec.js`                                                     |
-| Reduced motion where applicable       | Passed  | One global rule in `styles/index.css`, checked by reading the code   |
-| Screen reader                         | Not Run | Needs a person with NVDA or VoiceOver                                |
+| Item                                  | Result  | Evidence                                                                    |
+| ------------------------------------- | ------- | --------------------------------------------------------------------------- |
+| Semantic landmarks and headings       | Passed  | axe on every page, in both languages                                        |
+| Keyboard-only navigation              | Passed  | Walk through every focus stop on 9 combinations of page and language        |
+| Visible focus                         | Passed  | Same walk                                                                   |
+| Labels and accessible names           | Passed  | axe                                                                         |
+| Contrast                              | Passed  | axe, and 4.59:1 or more where axe cannot decide                             |
+| Error identification and instructions | Passed  | `FormField.test.jsx`, `InquiryForm.test.jsx`                                |
+| Dialog and menu focus behavior        | Passed  | `layout.spec.js`                                                            |
+| Reduced motion where applicable       | Passed  | One global rule in `styles/index.css`, and `states.spec.js` for the gallery |
+| Screen reader                         | Not Run | Needs a person with NVDA or VoiceOver                                       |
 
 ## Data and security boundaries
 
@@ -79,7 +79,7 @@ The UFEF Frontend QA Checklist, filled in on 28 December 2026. Results are Passe
 | Safari on a Mac or iPhone         | Not Run | No Apple device available                                                                                   |
 | Console errors reviewed           | Passed  | The Chrome tests fail on any console error                                                                  |
 | Build command run                 | Passed  | `npm run build`                                                                                             |
-| Test commands run                 | Passed  | 65 unit and component tests. 92 end-to-end tests: 91 passed in the full run, and the last one after its fix |
+| Test commands run                 | Passed  | 65 unit and component tests. 98 end-to-end tests: 97 passed in the full run, and the last one after its fix |
 | Known limitations documented      | Passed  | README                                                                                                      |
 | Handoff notes completed           | Passed  | README                                                                                                      |
 
@@ -101,5 +101,11 @@ SEO is 92 where a link says "Learn More", which Lighthouse finds too general. Th
 
 ## Found and fixed in the last review
 
+- A tab that was open during an update of the site showed an error on the next page. It now reloads once.
+- A broken address such as `/en#%` replaced the page with an error. It is now ignored.
+- Pressing the same section link twice scrolled the page but left the keyboard focus on the link.
+- The photo gallery blocked Alt and the arrow keys, which go back and forward in the browser.
+- The gallery thumbnails moved smoothly even when the system asks for reduced motion.
+- The privacy text did not mention the scroll position, which the browser also remembers.
 - Safari's engine broke the curved Arabic text on the home page into separate letters in the wrong order. Each word
   is now turned as a whole.

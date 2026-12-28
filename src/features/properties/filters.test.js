@@ -1,4 +1,5 @@
 import { expect, test } from 'vitest';
+import ar from '../../i18n/ar.json';
 import en from '../../i18n/en.json';
 import { FEATURES, PROPERTIES } from '../../mocks/properties.js';
 import {
@@ -68,7 +69,14 @@ test('pages hold three items, and a page past the end becomes the last', () => {
 
 test('the mock data is complete', () => {
   expect(new Set(PROPERTIES.map(({ slug }) => slug)).size).toBe(PROPERTIES.length);
-  for (const { location, type, category, features, cover, photos } of PROPERTIES) {
+  for (const property of PROPERTIES) {
+    const { location, type, category, features, cover, photos, text, keywords } = property;
+    for (const [name, copy] of [
+      [text.en.name, en],
+      [text.ar.name, ar],
+    ]) {
+      expect(keywords).toContain(`${name} ${copy.property.location[location]}`);
+    }
     expect(FILTER_OPTIONS.location).toContain(location);
     expect(FILTER_OPTIONS.type).toContain(type);
     expect(en.property.category).toHaveProperty(category);

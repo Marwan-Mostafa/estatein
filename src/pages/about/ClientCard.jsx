@@ -1,8 +1,8 @@
 import { useTranslation } from 'react-i18next';
 import Button from '../../components/ui/Button.jsx';
 import Icon from '../../components/ui/Icon.jsx';
-import { FRAMED_CARD } from './styles.js';
 import { cx } from '../../lib/cx.js';
+import { FRAMED_CARD } from './styles.js';
 
 /** The clients are fictional, so their website is the address reserved for examples. */
 const WEBSITE = 'https://example.com/';

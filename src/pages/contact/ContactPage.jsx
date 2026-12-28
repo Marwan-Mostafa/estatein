@@ -1,9 +1,8 @@
 import { useTranslation } from 'react-i18next';
-import { HEADING_SPACE } from '../../components/sections/CarouselSection.jsx';
 import TileBand from '../../components/sections/TileBand.jsx';
 import Container from '../../components/ui/Container.jsx';
 import PageHero from '../../components/ui/PageHero.jsx';
-import SectionHeading from '../../components/ui/SectionHeading.jsx';
+import SectionHeading, { HEADING_SPACE } from '../../components/ui/SectionHeading.jsx';
 import ContactForm from '../../features/inquiry/ContactForm.jsx';
 import { OFFICES, phoneLink } from './offices.js';
 import Offices from './Offices.jsx';

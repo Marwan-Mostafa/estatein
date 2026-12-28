@@ -1,12 +1,11 @@
 import { useTranslation } from 'react-i18next';
 import wavesPattern from '../../assets/waves-pattern.svg';
-import { HEADING_SPACE } from '../../components/sections/CarouselSection.jsx';
 import QuickLinks from '../../components/sections/QuickLinks.jsx';
 import Button from '../../components/ui/Button.jsx';
 import Container from '../../components/ui/Container.jsx';
 import PageHero from '../../components/ui/PageHero.jsx';
 import RingIcon from '../../components/ui/RingIcon.jsx';
-import SectionHeading from '../../components/ui/SectionHeading.jsx';
+import SectionHeading, { HEADING_SPACE } from '../../components/ui/SectionHeading.jsx';
 import { useLocalizedPath } from '../../hooks/useLocalizedPath.js';
 import { cx } from '../../lib/cx.js';
 

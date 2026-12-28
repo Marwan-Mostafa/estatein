@@ -1,5 +1,8 @@
 import { cx } from '../../lib/cx.js';
 
+/** The space between a section's heading and its content. */
+export const HEADING_SPACE = 'mb-10 lg:mb-15 2xl:mb-20';
+
 const STAR = 'M12 0c1 7 5 11 12 12-7 1-11 5-12 12-1-7-5-11-12-12C7 11 11 7 12 0z';
 
 function Stars() {

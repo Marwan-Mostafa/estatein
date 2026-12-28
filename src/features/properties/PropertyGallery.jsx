@@ -27,7 +27,6 @@ export default function PropertyGallery({ name, photos }) {
     const offset = thumbnail.getBoundingClientRect().left - strip.getBoundingClientRect().left;
     strip.scrollBy?.({
       left: offset - (strip.clientWidth - thumbnail.clientWidth) / 2,
-      behavior: 'smooth',
     });
   }, [current]);
 
@@ -36,6 +35,8 @@ export default function PropertyGallery({ name, photos }) {
   }
 
   function handleKeyDown(event) {
+    // With a modifier, the keys belong to the browser: Alt and an arrow go back or forward.
+    if (event.altKey || event.ctrlKey || event.metaKey || event.shiftKey) return;
     const forwardKey = i18n.dir() === 'rtl' ? 'ArrowLeft' : 'ArrowRight';
     if (event.key === 'ArrowLeft' || event.key === 'ArrowRight') {
       event.preventDefault();
@@ -53,7 +54,7 @@ export default function PropertyGallery({ name, photos }) {
     >
       <ul
         ref={stripRef}
-        className="flex gap-2.5 overflow-x-auto rounded-card border border-line bg-canvas p-2.5 max-md:order-1 2xl:gap-5 2xl:p-5"
+        className="flex gap-2.5 overflow-x-auto scroll-smooth rounded-card border border-line bg-canvas p-2.5 max-md:order-1 2xl:gap-5 2xl:p-5"
       >
         {photos.map((photo, index) => (
           <li key={photo} className="min-w-17 flex-1 basis-0 md:min-w-24 lg:max-w-1/9">
@@ -87,12 +88,14 @@ export default function PropertyGallery({ name, photos }) {
           sizes="(width >= 48rem) 45vw, 90vw"
           className={LARGE_PHOTO}
         />
-        <PropertyPhoto
-          name={photos[next]}
-          alt={labelOf(next)}
-          sizes="45vw"
-          className={cx(LARGE_PHOTO, 'max-md:hidden')}
-        />
+        {photos.length > 1 && (
+          <PropertyPhoto
+            name={photos[next]}
+            alt={labelOf(next)}
+            sizes="45vw"
+            className={cx(LARGE_PHOTO, 'max-md:hidden')}
+          />
+        )}
       </div>
 
       <div className="flex items-center gap-2.5 rounded-full border border-transparent bg-canvas p-2 max-md:order-2 max-md:justify-between md:self-center">

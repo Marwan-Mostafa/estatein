@@ -1,10 +1,10 @@
 import { useTranslation } from 'react-i18next';
 import houseInHand from '../../assets/about/house-in-hand.webp';
-import CarouselSection, { HEADING_SPACE } from '../../components/sections/CarouselSection.jsx';
+import CarouselSection from '../../components/sections/CarouselSection.jsx';
 import Stats from '../../components/sections/Stats.jsx';
 import Container from '../../components/ui/Container.jsx';
 import RingIcon from '../../components/ui/RingIcon.jsx';
-import SectionHeading from '../../components/ui/SectionHeading.jsx';
+import SectionHeading, { HEADING_SPACE } from '../../components/ui/SectionHeading.jsx';
 import { cx } from '../../lib/cx.js';
 import { padCount } from '../../lib/format.js';
 import ClientCard from './ClientCard.jsx';

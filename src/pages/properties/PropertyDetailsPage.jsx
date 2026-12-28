@@ -2,7 +2,7 @@ import { useTranslation } from 'react-i18next';
 import { useLoaderData } from 'react-router';
 import Container from '../../components/ui/Container.jsx';
 import Icon from '../../components/ui/Icon.jsx';
-import SectionHeading from '../../components/ui/SectionHeading.jsx';
+import SectionHeading, { HEADING_SPACE } from '../../components/ui/SectionHeading.jsx';
 import FaqSection from '../../features/faq/FaqSection.jsx';
 import InquiryForm from '../../features/inquiry/InquiryForm.jsx';
 import PropertyGallery from '../../features/properties/PropertyGallery.jsx';
@@ -58,7 +58,7 @@ export default function PropertyDetailsPage() {
           id="pricing-title"
           title={t('details.pricing')}
           description={t('details.pricingDescription', { name })}
-          className="mb-10 lg:mb-15 2xl:mb-20"
+          className={HEADING_SPACE}
         />
         <PropertyPricing property={property} />
       </section>

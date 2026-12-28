@@ -89,6 +89,8 @@ docs/              QA results, design comparison and the images above
 - **Sizes at 768 and 1024 are our own.** The design covers 390, 1440 and 1920 only.
 - **Focus moves to the new content after navigation**, as it does on a full page load, so keyboard and
   screen reader users are not left on the link they pressed.
+- **A tab from before an update reloads itself once.** Each version has its own page files, so an old tab would
+  otherwise fail on the next page it opens.
 - **The mobile menu is a native modal `dialog`**, which handles Escape and focus without a library.
 - **The logo and the tile pattern were traced from the design exports.** The wave pattern is redrawn in the
   same style. The language switch, open mobile menu and not-found page are our own designs.

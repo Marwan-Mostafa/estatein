@@ -19,7 +19,7 @@ function page(load) {
   return async () => ({ Component: (await load()).default });
 }
 
-export const routes = [
+const routes = [
   {
     path: '/',
     loader: () => redirect(`/${detectLanguage(navigator.languages)}`),
